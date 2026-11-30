@@ -5,7 +5,7 @@
 ## Where things stand
 
 - **Live app:** https://nix117d.github.io/piano-stars/ (GitHub Pages, from the `gh-pages` branch). It is installed on the tablet's home screen, and was checked there offline with the keyboard on 2026-11-25.
-- **Code:** https://github.com/Nix117d/piano-stars (public). `main` holds v1. `build/v1` is the same commit and can be deleted. Commits use the GitHub no-reply address.
+- **Code:** https://github.com/Nix117d/piano-stars (public). `main` holds v1 and everything since. The only other branch is `gh-pages`, the built site. Commits use the GitHub no-reply address.
 - **Health:** 225 automated tests pass (`npm test`). `npx tsc --noEmit` is clean and `npm run build` succeeds.
 - **How it was built:**
   - design: [spec](superpowers/specs/2026-11-24-piano-stars-design.md)
